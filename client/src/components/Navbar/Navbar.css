@@ -1,0 +1,25 @@
+.navbar {
+  height: 70px;
+  background: #1f2937;
+  color: white;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 0 32px;
+}
+
+.navbar h2 {
+  font-size: 22px;
+}
+
+.navbar p {
+  font-size: 14px;
+  color: #d1d5db;
+}
+
+.status {
+  font-size: 15px;
+  font-weight: bold;
+}
